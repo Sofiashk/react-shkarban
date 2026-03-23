@@ -7,8 +7,6 @@ function UserForm() {
     groupCode: "",
     email: ""
   });
-
-  // обробник зміни полів
   const handleChange = (e) => {
     const { name, value } = e.target;
 
